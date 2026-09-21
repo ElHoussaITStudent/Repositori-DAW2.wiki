@@ -1,1 +1,0 @@
-Benvinguts a la Wiki del Repositori
