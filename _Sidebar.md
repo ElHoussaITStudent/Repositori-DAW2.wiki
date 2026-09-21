@@ -1,4 +1,4 @@
-# INDEX
+# [Inici](https://github.com/ElHoussaITStudent/Repositori-DAW2/wiki)
 
 ## 1. [Documents del RA1](https://github.com/ElHoussaITStudent/Repositori-DAW2/wiki/RA1)
 ## 2. [Documents del RA2](https://github.com/ElHoussaITStudent/Repositori-DAW2/wiki/RA2)
