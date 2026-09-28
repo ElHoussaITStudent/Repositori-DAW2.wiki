@@ -28,5 +28,6 @@ Ara el que queda és instal·lar Docker dins del servidor, prèviament hem de te
 4. sudo chmod a+r /etc/apt/keyrings/docker.asc
 5. echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 6. sudo apt-get update
+
 Pas 5: Instal·lació de Docker
 Finalment, instal·lem Docker amb la comanda següent: "sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y"
