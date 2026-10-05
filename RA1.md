@@ -1,4 +1,4 @@
-INDEX DE CONTINGUTS
+# **INDEX DE CONTINGUTS**
 
 * [RA1.1](url)
 * [RA1.2](url)
@@ -7,8 +7,8 @@ INDEX DE CONTINGUTS
 * [RA1.5](url)
 
 ***
-RA1
-Documentació Pt3 - Instal·lar de l'entorn pel servidor Web:
+# **RA1**
+## Pt3 - Instal·lar de l'entorn pel servidor Web:
 
 Pas 1: Configuració inicial a VMware
 A VMware creem una nova màquina virtual, hem d'especificar el nom, on es guardarà el disc dur, quina ISO volem utilitzar (Ubuntu Server) i les característiques de la màquina (RAM, emmagatzematge, processadors, etc...)
@@ -31,3 +31,21 @@ Ara el que queda és instal·lar Docker dins del servidor, prèviament hem de te
 
 Pas 5: Instal·lació de Docker
 Finalment, instal·lem Docker amb la comanda següent: "sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y"
+
+
+***
+
+## Pt4 - Instal·lar servidor web Nginx  
+### Pas 1:
+* Instalem i confugurem Nginx, creem el directori Nginx en /opt/nginx-server i donem permisos amb chmod 777
+### Pas 2:
+* Creem l'arxiu de configuracio docker-compose.yml dins de la carpeta anteriorment creada amb les seguents comandes:  
+<img width="330" height="177" alt="Captura desde 2026-10-05 16-23-45" src="https://github.com/user-attachments/assets/f99687d2-dcfc-47ae-9bc1-06b76d0fb76c" />  
+
+### Pas 3:
+* Una vegada confugurat correctament Nginx, creem una carpeta per posar contingut per pugar a docker
+* Creem la carpeta /opt/nginx-server/html amb un index.html dins, editem el index.html amb nano  
+### Pas 4:
+* Pugem el contingut amb la comanda sudo docker compose up -d
+* Per comprovar si ha funcionat correctament, posem la adresa ip del servidor amb un navagador amb el port 80 obert
+<img width="651" height="174" alt="Captura desde 2026-10-05 16-04-57" src="https://github.com/user-attachments/assets/dd7d8c86-c5df-4134-a7b9-428475f29e30" />
