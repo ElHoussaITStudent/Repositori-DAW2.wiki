@@ -49,3 +49,23 @@ Finalment, instal·lem Docker amb la comanda següent: "sudo apt-get install doc
 * Pugem el contingut amb la comanda sudo docker compose up -d
 * Per comprovar si ha funcionat correctament, posem la adresa ip del servidor amb un navagador amb el port 80 obert
 <img width="651" height="174" alt="Captura desde 2026-10-05 16-04-57" src="https://github.com/user-attachments/assets/dd7d8c86-c5df-4134-a7b9-428475f29e30" />
+
+## Pt5 - Instal·lar Portainer
+
+### Pas 1:
+- Instal·lem i configurem Portainer, creem el directori en `/opt/portainer` i ens movem a dins amb `cd /opt/portainer`
+
+### Pas 2:
+- Creem l'arxiu de configuració `docker-compose.yml` dins de la carpeta anteriorment creada amb la següent configuració:
+
+<img width="440" height="369" alt="Captura desde 2026-10-19 17-28-21" src="https://github.com/user-attachments/assets/b9ca95b2-027e-4af3-a62e-886451973fa2" />
+
+### Pas 3:
+- Pugem el contingut amb la comanda `sudo docker compose up -d`
+- Executem la següent comanda per poder buscar el token de seguretat que ens demanarà després al navegador: `sudo docker logs portainer | grep setup_token`
+
+### Pas 4:
+- Busquem en el navegador l'adreça IP amb el port 9443 i comprovem que funciona:
+
+<img width="590" height="295" alt="Captura desde 2026-10-19 17-32-11" src="https://github.com/user-attachments/assets/5c4afa34-d9c3-425a-ad92-1c79a192d33d" />
+
