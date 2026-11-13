@@ -83,7 +83,7 @@ Finalment, instal·lem Docker amb la comanda següent: "sudo apt-get install doc
 
 ### Pas 3:
 - Entrem a Portainer des del navegador (https://"IP del servidor":9443), anem a l'apartat Networks i creem una nova xarxa amb el driver bridge:
-<img width="1582" height="895" alt="Captura desde 2026-11-09 20-46-18" src="https://github.com/user-attachments/assets/440bfdbe-97b1-4baa-924c-f22f99678de5" />
+<img width="600" height="600" alt="Captura desde 2026-11-09 20-46-18" src="https://github.com/user-attachments/assets/440bfdbe-97b1-4baa-924c-f22f99678de5" />
 
 
 ### Pas 4:
@@ -103,5 +103,4 @@ Finalment, instal·lem Docker amb la comanda següent: "sudo apt-get install doc
 
 ### Pas 6:
 - Busquem en el navegador l'adreça IP amb el port 8080 (http://"Ip del servidor":8080), iniciem sessió amb l'usuari root i comprovem que funciona:
-<img width="627" height="555" alt="Captura desde 2026-11-09 21-02-49" src="https://github.com/user-attachments/assets/494b12e8-00f4-4eca-a7c1-fae1d7cee181" />
-<img width="1858" height="1014" alt="Captura desde 2026-11-09 21-22-28" src="https://github.com/user-attachments/assets/a24a7052-192b-4ad9-a182-c95fada236f7" />
+<img width="500" height="500" alt="Captura desde 2026-11-09 21-02-49" src="https://github.com/user-attachments/assets/494b12e8-00f4-4eca-a7c1-fae1d7cee181" /><img width="500" height="500" alt="Captura desde 2026-11-09 21-22-28" src="https://github.com/user-attachments/assets/a24a7052-192b-4ad9-a182-c95fada236f7" />
