@@ -70,3 +70,38 @@ Finalment, instal·lem Docker amb la comanda següent: "sudo apt-get install doc
 
 <img width="590" height="295" alt="Captura desde 2026-10-19 17-32-11" src="https://github.com/user-attachments/assets/5c4afa34-d9c3-425a-ad92-1c79a192d33d" />
 
+
+## Pt6 - Instal·lació de MySQL + phpMyAdmin
+
+### Pas 1:
+- Instal·lem i configurem MySQL, creem el directori mysql i ens movem a dins
+- Creem l'arxiu de configuració "docker-compose.yml" dins de la carpeta anteriorment creada amb la següent configuració:
+<img width="679" height="346" alt="Captura desde 2026-11-13 15-54-01" src="https://github.com/user-attachments/assets/d7e5b774-8639-4778-a5a6-ee0d3c7ce731" />
+
+### Pas 2:
+- Pugem el contingut amb la comanda "sudo docker compose up -d"
+
+### Pas 3:
+- Entrem a Portainer des del navegador (https://"IP del servidor":9443), anem a l'apartat Networks i creem una nova xarxa amb el driver bridge:
+<img width="1582" height="895" alt="Captura desde 2026-11-09 20-46-18" src="https://github.com/user-attachments/assets/440bfdbe-97b1-4baa-924c-f22f99678de5" />
+
+
+### Pas 4:
+- Instal·lem i configurem phpMyAdmin, creem el directori phpmyadmin i ens movem a dins
+- Creem l'arxiu de configuració "docker-compose.yml" dins de la carpeta anteriorment creada amb la següent configuració:
+
+<img width="389" height="214" alt="Captura desde 2026-11-13 15-59-49" src="https://github.com/user-attachments/assets/82a7a421-8b61-4d7a-9981-8419abba817b" />
+
+
+- Pugem el contingut amb la comanda "sudo docker compose up -d"
+
+### Pas 5:
+- Afegim els contenidors de MySQL, NGINX i phpMyAdmin a la xarxa utilitzant la comanda "docker network connect":
+  - sudo docker network connect --alias mysql xarxa-mysql mysql-container
+  - sudo docker network connect xarxa-mysql nginx-web
+  - sudo docker network connect xarxa-mysql phpmyadmin
+
+### Pas 6:
+- Busquem en el navegador l'adreça IP amb el port 8080 (http://"Ip del servidor":8080), iniciem sessió amb l'usuari root i comprovem que funciona:
+<img width="627" height="555" alt="Captura desde 2026-11-09 21-02-49" src="https://github.com/user-attachments/assets/494b12e8-00f4-4eca-a7c1-fae1d7cee181" />
+<img width="1858" height="1014" alt="Captura desde 2026-11-09 21-22-28" src="https://github.com/user-attachments/assets/a24a7052-192b-4ad9-a182-c95fada236f7" />
