@@ -104,4 +104,6 @@ Finalment, instal·lem Docker amb la comanda següent: "sudo apt-get install doc
 
 ### Pas 6:
 - Busquem en el navegador l'adreça IP amb el port 8080 (http://"Ip del servidor":8080), iniciem sessió amb l'usuari root i comprovem que funciona:
-<img width="500" height="500" alt="Captura desde 2026-11-09 21-02-49" src="https://github.com/user-attachments/assets/494b12e8-00f4-4eca-a7c1-fae1d7cee181" /><img width="500" height="500" alt="Captura desde 2026-11-09 21-22-28" src="https://github.com/user-attachments/assets/a24a7052-192b-4ad9-a182-c95fada236f7" />
+<img width="400" height="400" alt="Captura desde 2026-11-09 21-02-49" src="https://github.com/user-attachments/assets/494b12e8-00f4-4eca-a7c1-fae1d7cee181" />
+<br>
+<img width="800" height="600" alt="Captura desde 2026-11-09 21-22-28" src="https://github.com/user-attachments/assets/a24a7052-192b-4ad9-a182-c95fada236f7" />
